@@ -81,6 +81,14 @@
                <p>Set the score definition (P0013)</p>
             </changeDesc>
          </change>
+         <change n="7" isodate="2026-12-25">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Set the repeats and endings (P0012)</p>
+            </changeDesc>
+         </change>
       </revisionDesc>
    </meiHead>
    <music xml:id="music-1">
@@ -177,7 +185,7 @@
                      </staff>
                   </measure>
                   <sb xml:id="sb-1-4" n="1"/>
-                  <measure xml:id="measure-4" n="4" facs="#zone-1-4">
+                  <measure xml:id="measure-4" n="4" facs="#zone-1-4" right="dbl">
                      <staff xml:id="measure-4-staff-1" n="1">
                         <layer xml:id="measure-4-layer-1" n="1"/>
                      </staff>
@@ -240,7 +248,7 @@
                         <layer xml:id="measure-7-layer-4" n="1"/>
                      </staff>
                   </measure>
-                  <measure xml:id="measure-8" n="8" facs="#zone-1-8">
+                  <measure xml:id="measure-8" n="8" facs="#zone-1-8" right="end">
                      <staff xml:id="measure-8-staff-1" n="1">
                         <layer xml:id="measure-8-layer-1" n="1"/>
                      </staff>
@@ -338,7 +346,7 @@
                      </staff>
                   </measure>
                   <sb xml:id="sb-2-4" n="1"/>
-                  <measure xml:id="measure-13" n="5" facs="#zone-2-4">
+                  <measure xml:id="measure-13" n="5" facs="#zone-2-4" right="dbl">
                      <staff xml:id="measure-13-staff-1" n="1">
                         <layer xml:id="measure-13-layer-1" n="1"/>
                      </staff>
@@ -395,7 +403,7 @@
                         <layer xml:id="measure-16-layer-4" n="1"/>
                      </staff>
                   </measure>
-                  <measure xml:id="measure-17" n="9" facs="#zone-2-8">
+                  <measure xml:id="measure-17" n="9" facs="#zone-2-8" right="end">
                      <staff xml:id="measure-17-staff-1" n="1">
                         <layer xml:id="measure-17-layer-1" n="1"/>
                      </staff>
