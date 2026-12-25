@@ -8,3 +8,4 @@ timestamp,task_id,subtask_id,user_id,action,outcome,detail,command,version,input
 2026-12-25T19:16:39.621Z,P0004,,297915765,submit_encoding,accepted,,campaign.submitOmrLayout,2,"{""task_id"":""P0004"",""staves"":0,""grandstaves"":0,""measures"":17,""systems"":4}",7
 2026-12-25T19:17:14.726Z,P0001,S0001,297915765,submit_validation,accepted,pass,campaign.submitValidation,2,"{""task_id"":""P0001"",""subtask_id"":""S0001"",""verdict"":""pass""}",9
 2026-12-25T19:17:17.654Z,P0004,S0001,297915765,claim_validation,accepted,,campaign.claimValidation,1,"{""task_id"":""P0004"",""subtask_id"":""S0001""}",10
+2026-12-25T19:17:22.641Z,P0008,S0001,297915765,claim_validation,accepted,,campaign.claimValidation,1,"{""task_id"":""P0008"",""subtask_id"":""S0001""}",8
