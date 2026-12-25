@@ -1,0 +1,65 @@
+schema_version: 3
+campaign:
+  name: "verify-20261225-walk"
+  title: "Marsch und Walzer, Polka und Ländler, Signal"
+  description: ""
+  instigator: "297915765"
+  repo_id: 1511725237
+  language: "en"
+  license: "CC-BY-4.0"
+automation:
+  central_repository: "lets-encode/lets-encode"
+  ref: "develop"
+  path: "scripts/coordinator.ts"
+source:
+  kind: "facsimile"
+  images:
+    - "sources/img/01.png"
+    - "sources/img/02.png"
+    - "sources/img/03.png"
+    - "sources/img/04.png"
+    - "sources/img/05.png"
+  header:
+    title: ""
+    composer: ""
+    publisher: ""
+    date: ""
+  rights_acknowledged: "1"
+pieces:
+  - id: "piece-01"
+    kind: "facsimile"
+    preparation: "measure-detection"
+    path: "sources/piece-01/score.mei"
+    encoding: "sources/piece-01/upload.mei"
+    zones:
+      - { surface: 1, ulx: 0, uly: 0, lrx: 1890, lry: 2673 }
+      - { surface: 2, ulx: 0, uly: 0, lrx: 1890, lry: 2673 }
+    header:
+      title: "Marsch und Walzer"
+      composer: ""
+  - id: "piece-02"
+    kind: "facsimile"
+    preparation: "omr-instruments"
+    path: "sources/piece-02/score.mei"
+    zones:
+      - { surface: 3, ulx: 0, uly: 0, lrx: 1890, lry: 2673 }
+      - { surface: 4, ulx: 0, uly: 0, lrx: 1890, lry: 2673 }
+    header:
+      title: "Polka und Ländler"
+      composer: ""
+  - id: "piece-03"
+    kind: "facsimile"
+    preparation: "measure-detection"
+    path: "sources/piece-03/score.mei"
+    zones:
+      - { surface: 5, ulx: 0, uly: 0, lrx: 1890, lry: 2673 }
+    header:
+      title: "Signal"
+      composer: ""
+validation:
+  required_validations: 1
+  pass_threshold: 1
+  allow_self_validation: true
+locking:
+  stale_after_minutes: 1440
+  max_claims_per_person: 10
