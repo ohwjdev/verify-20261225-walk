@@ -13,6 +13,16 @@ P0006,,sources/piece-02/score.mei,staff-layout,,,P0005
 P0006,S0001,sources/piece-02/score.mei,staff-layout,,,
 P0007,,sources/piece-02/score.mei,staff-naming,,,P0006
 P0007,S0001,sources/piece-02/score.mei,staff-naming,,,
+P0012,,sources/piece-02/score.mei,repeats,,,P0005
+P0012,S0001,sources/piece-02/score.mei,repeats,,,
+P0013,,sources/piece-02/score.mei,scoredef-mdiv-1,,,P0007
+P0013,S0001,sources/piece-02/score.mei,scoredef-mdiv-1,,,
+P0014,,sources/piece-02/score.mei,scoredef-mdiv-2,,,P0013
+P0014,S0001,sources/piece-02/score.mei,scoredef-mdiv-2,,,
+T0002,,sources/piece-02/score.mei,segment-mdiv-1,,,P0012 P0013
+T0002,S0001,sources/piece-02/score.mei,segment-mdiv-1,,,
+T0003,,sources/piece-02/score.mei,segment-mdiv-2,,,P0012 P0014
+T0003,S0001,sources/piece-02/score.mei,segment-mdiv-2,,,
 P0008,,sources/piece-03/score.mei,measure-zones,,,
 P0008,S0001,sources/piece-03/score.mei,measure-zones,,,
 P0009,,sources/piece-03/score.mei,segmentation,,,P0008
