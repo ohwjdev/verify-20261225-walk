@@ -26,7 +26,7 @@ T0003,S0001,pending,,,
 P0008,,completed,297915765,2026-12-25T19:16:35.170Z,
 P0008,S0001,completed,,,pass|297915765|2026-12-25T19:17:51.028Z
 P0009,,validation_required,297915765,2026-12-25T19:19:12.866Z,
-P0009,S0001,validation_required,,,
+P0009,S0001,validation_required,,,pass
 P0010,,encoding_required,,,
 P0010,S0001,pending,,,
 P0011,,encoding_required,,,
