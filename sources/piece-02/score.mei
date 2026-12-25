@@ -89,6 +89,14 @@
                <p>Set the repeats and endings (P0012)</p>
             </changeDesc>
          </change>
+         <change n="8" isodate="2026-12-25">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Set the score definition (P0014)</p>
+            </changeDesc>
+         </change>
       </revisionDesc>
    </meiHead>
    <music xml:id="music-1">
@@ -267,21 +275,21 @@
          </mdiv>
          <mdiv xml:id="mdiv-2" n="2" label="Ländler">
             <score xml:id="score-2">
-               <scoreDef xml:id="scoreDef-2" keysig="2s">
+               <scoreDef xml:id="scoreDef-2" keysig="1s">
                   <staffGrp xml:id="scoreDef-2-staffGrp-1">
-                     <staffDef xml:id="scoreDef-2-staffDef-1" n="1" lines="5" clef.shape="G" clef.line="2" meter.count="2" meter.unit="4">
+                     <staffDef xml:id="scoreDef-2-staffDef-1" n="1" lines="5" clef.shape="G" clef.line="2" meter.count="3" meter.unit="4">
                         <label xml:id="scoreDef-2-label-1">Violine</label>
                         <instrDef xml:id="scoreDef-2-instrDef-1"/>
                      </staffDef>
-                     <staffDef xml:id="scoreDef-2-staffDef-2" n="2" lines="5" clef.shape="G" clef.line="2" keysig="3s" meter.count="2" meter.unit="4">
+                     <staffDef xml:id="scoreDef-2-staffDef-2" n="2" lines="5" clef.shape="G" clef.line="2" keysig="2s" trans.diat="-4" trans.semi="-7" meter.count="3" meter.unit="4">
                         <label xml:id="scoreDef-2-label-2">Horn in F</label>
                         <instrDef xml:id="scoreDef-2-instrDef-2"/>
                      </staffDef>
-                     <staffDef xml:id="scoreDef-2-staffDef-3" n="3" lines="5" clef.shape="F" clef.line="4" keysig="0" meter.count="2" meter.unit="4">
+                     <staffDef xml:id="scoreDef-2-staffDef-3" n="3" lines="5" clef.shape="perc" clef.line="3" keysig="0" meter.count="3" meter.unit="4">
                         <label xml:id="scoreDef-2-label-3">Becken</label>
                         <instrDef xml:id="scoreDef-2-instrDef-3"/>
                      </staffDef>
-                     <staffDef xml:id="scoreDef-2-staffDef-4" n="4" lines="5" clef.shape="F" clef.line="4" meter.count="2" meter.unit="4">
+                     <staffDef xml:id="scoreDef-2-staffDef-4" n="4" lines="5" clef.shape="F" clef.line="4" meter.count="3" meter.unit="4">
                         <label xml:id="scoreDef-2-label-4">Violoncello</label>
                         <instrDef xml:id="scoreDef-2-instrDef-4"/>
                      </staffDef>
@@ -360,6 +368,12 @@
                         <layer xml:id="measure-13-layer-4" n="1"/>
                      </staff>
                   </measure>
+                  <scoreDef xml:id="scoredef-change-2" keysig="3s" meter.count="2" meter.unit="4">
+                     <staffGrp xml:id="scoredef-change-2-staffGrp-1">
+                        <staffDef xml:id="scoredef-change-2-staffDef-1" n="2" keysig="4s"/>
+                        <staffDef xml:id="scoredef-change-2-staffDef-2" n="3" keysig="0" keysig.visible="false"/>
+                     </staffGrp>
+                  </scoreDef>
                   <measure xml:id="measure-14" n="6" facs="#zone-2-5">
                      <staff xml:id="measure-14-staff-1" n="1">
                         <layer xml:id="measure-14-layer-1" n="1"/>
