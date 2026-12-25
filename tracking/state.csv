@@ -24,7 +24,7 @@ P0006,S0001,completed,,,pass|297915765|2026-12-25T19:24:15.737Z
 P0007,,completed,297915765,2026-12-25T19:26:19.991Z,
 P0007,S0001,completed,,,pass|297915765|2026-12-25T19:27:34.703Z
 P0012,,validation_required,297915765,2026-12-25T19:34:28.839Z,
-P0012,S0001,validation_required,,,
+P0012,S0001,validation_required,,,pass
 P0013,,completed,297915765,2026-12-25T19:33:09.527Z,
 P0013,S0001,completed,,,pass|297915765|2026-12-25T19:35:20.683Z
 P0014,,encoding_required,,,
