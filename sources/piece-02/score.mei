@@ -180,7 +180,7 @@
                   <measure xml:id="measure-1" n="1" facs="#zone-1-1">
                      <staff xml:id="mdiv-1-p1-staff-1" n="1">
                         <layer xml:id="z1v9lr7l" n="1">
-                           <note xml:id="a1wgnpf" dur="4" oct="4" pname="b" stem.dir="down" />
+                           <note xml:id="a1wgnpf" artic="stacc" dur="4" oct="4" pname="b" stem.dir="down" />
                            <note xml:id="bqh9izf" dur="8" oct="4" pname="g" stem.dir="up" />
                            <note xml:id="c1tt4ko8" dur="8" oct="4" pname="f" stem.dir="up" accid.ges="s" />
                         </layer>
