@@ -38,7 +38,7 @@ P0008,S0001,completed,,,pass|297915765|2026-12-25T19:17:51.028Z
 P0009,,completed,297915765,2026-12-25T19:19:12.866Z,
 P0009,S0001,completed,,,pass|297915765|2026-12-25T19:20:39.952Z
 P0010,,validation_required,297915765,2026-12-26T14:14:20.821Z,
-P0010,S0001,validation_required,,,
+P0010,S0001,validation_required,,,fail
 P0011,,completed,297915765,2026-12-25T19:26:34.436Z,
 P0011,S0001,completed,,,pass|297915765|2026-12-25T19:28:17.064Z
 T0001,,encoding_required,,,
