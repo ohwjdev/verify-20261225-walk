@@ -81,6 +81,14 @@
                <p>Set the repeats and endings (P0010)</p>
             </changeDesc>
          </change>
+         <change n="7" isodate="2026-12-26">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Set the repeats and endings (P0010)</p>
+            </changeDesc>
+         </change>
       </revisionDesc>
    </meiHead>
    <music xml:id="music-1">
@@ -137,7 +145,7 @@
                         </layer>
                      </staff>
                   </measure>
-                  <measure xml:id="measure-3" n="3" facs="#zone-1-3" right="dbl">
+                  <measure xml:id="measure-3" n="3" facs="#zone-1-3">
                      <staff xml:id="measure-3-staff-1" n="1">
                         <layer xml:id="measure-3-layer-1" n="1">
                            <mRest xml:id="measure-3-mRest-1"/>
@@ -205,7 +213,7 @@
                         </layer>
                      </staff>
                   </measure>
-                  <measure xml:id="measure-8" n="8" facs="#zone-1-8">
+                  <measure xml:id="measure-8" n="8" facs="#zone-1-8" right="end">
                      <staff xml:id="measure-8-staff-1" n="1">
                         <layer xml:id="measure-8-layer-1" n="1">
                            <mRest xml:id="measure-8-mRest-1"/>

@@ -87,3 +87,4 @@ timestamp,task_id,subtask_id,user_id,action,outcome,detail,command,version,input
 2026-12-26T14:18:33.749Z,P0010,S0001,297915765,claim_validation,accepted,,campaign.claimValidation,1,"{""task_id"":""P0010"",""subtask_id"":""S0001""}",86
 2026-12-26T14:19:05.681Z,P0010,S0001,297915765,submit_validation,accepted,fail,campaign.submitValidation,2,"{""task_id"":""P0010"",""subtask_id"":""S0001"",""verdict"":""fail""}",87
 2026-12-26T14:19:57.613Z,P0010,,297915765,claim_encoding,accepted,,campaign.claimTask,1,"{""task_id"":""P0010""}",88
+2026-12-26T14:21:36.588Z,P0010,,297915765,submit_encoding,accepted,,campaign.submitRepeats,1,"{""task_id"":""P0010"",""repeats"":0,""barlines"":1,""endings"":0,""signs"":0}",89
