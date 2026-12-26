@@ -1,2 +1,3 @@
 comment_id,task_id,subtask_id,kind,page,measure_start,measure_end,author_id,timestamp,resolved,parent_id,body,fragment
 581c9d1f,P0011,S0001,fail,1,1,,297915765,2026-12-25T19:25:05.283Z,true,,"Staff 2 (Kleine Trommel), name: Please enter the short name Kl. Tr. for the drum.",
+,T0002,S0001,fail,1,,,,,,,Test: staff 3 opens with a bass clef; I correct it myself.,
