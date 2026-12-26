@@ -80,3 +80,4 @@ timestamp,task_id,subtask_id,user_id,action,outcome,detail,command,version,input
 2026-12-26T14:14:20.821Z,P0010,,297915765,submit_encoding,accepted,,campaign.submitRepeats,1,"{""task_id"":""P0010"",""repeats"":0,""barlines"":1,""endings"":0,""signs"":0}",79
 2026-12-26T14:16:05.575Z,T0002,S0001,297915765,claim_validation,accepted,,campaign.claimValidation,1,"{""task_id"":""T0002"",""subtask_id"":""S0001""}",80
 2026-12-26T14:16:07.432Z,P0010,S0001,297915765,claim_validation,accepted,,campaign.claimValidation,1,"{""task_id"":""P0010"",""subtask_id"":""S0001""}",81
+2026-12-26T14:16:47.791Z,T0002,S0001,297915765,review_edit,accepted,,campaign.reviewEdit,1,"{""task_id"":""T0002"",""subtask_id"":""S0001""}",82
