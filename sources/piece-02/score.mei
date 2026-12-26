@@ -116,6 +116,14 @@
                <p>Encoding of T0002 accepted.</p>
             </changeDesc>
          </change>
+         <change n="10" isodate="2026-12-26">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Corrected during review: Remove the bass clef of the cymbals</p>
+            </changeDesc>
+         </change>
       </revisionDesc>
    </meiHead>
    <music xml:id="music-1">
@@ -186,7 +194,6 @@
                      </staff>
                      <staff xml:id="mdiv-1-p1-staff-3" n="3">
                         <layer xml:id="v1bv5z2k" n="1">
-                           <clef xml:id="mdiv-1-p1-clef-1" shape="F" line="4"/>
                            <note xml:id="w147atgs" dur="4" oct="3" pname="d" stem.dir="up" />
                            <note xml:id="x1cyfsko" dur="4" oct="3" pname="d" stem.dir="up" />
                         </layer>
