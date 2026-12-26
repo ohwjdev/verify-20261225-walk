@@ -2,3 +2,4 @@ comment_id,task_id,subtask_id,kind,page,measure_start,measure_end,author_id,time
 581c9d1f,P0011,S0001,fail,1,1,,297915765,2026-12-25T19:25:05.283Z,true,,"Staff 2 (Kleine Trommel), name: Please enter the short name Kl. Tr. for the drum.",
 07af4d5d,T0002,S0001,fail,1,,,297915765,2026-12-26T14:16:47.791Z,,,Test: staff 3 opens with a bass clef; I correct it myself.,
 9c1b1c20,P0010,S0001,fail,1,1,,297915765,2026-12-26T14:19:05.681Z,,,"Test: the final barline of measure 8 is missing, and measure 3 has none.",
+c2fe732b,T0002,S0001,fail,1,,,297915765,2026-12-26T14:51:22.263Z,,,Test: add a staccato to the first note.,
