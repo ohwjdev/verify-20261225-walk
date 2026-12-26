@@ -124,6 +124,14 @@
                <p>Corrected during review: Remove the bass clef of the cymbals</p>
             </changeDesc>
          </change>
+         <change n="11" isodate="2026-12-26">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Corrected during review: Add a staccato</p>
+            </changeDesc>
+         </change>
       </revisionDesc>
    </meiHead>
    <music xml:id="music-1">
@@ -180,7 +188,7 @@
                   <measure xml:id="measure-1" n="1" facs="#zone-1-1">
                      <staff xml:id="mdiv-1-p1-staff-1" n="1">
                         <layer xml:id="z1v9lr7l" n="1">
-                           <note xml:id="a1wgnpf" dur="4" oct="4" pname="b" stem.dir="down" />
+                           <note xml:id="a1wgnpf" artic="stacc" dur="4" oct="4" pname="b" stem.dir="down" />
                            <note xml:id="bqh9izf" dur="8" oct="4" pname="g" stem.dir="up" />
                            <note xml:id="c1tt4ko8" dur="8" oct="4" pname="f" stem.dir="up" accid.ges="s" />
                         </layer>
